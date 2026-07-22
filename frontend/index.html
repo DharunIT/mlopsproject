@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI-Powered Self-Managing Software Operations Platform</title>
+    <link rel="stylesheet" href="/css/styles.css">
+    <script src="https://cdn.jsdelivr.net/npm/lucide@latest/dist/umd/lucide.js"></script>
+</head>
+<body>
+    <!-- Sidebar -->
+    <aside class="sidebar">
+        <div class="logo-container">
+            <div class="logo-icon">AI</div>
+            <div>
+                <div class="logo-title">MLOps Engine</div>
+                <div style="font-size: 11px; color: var(--text-dim);">Self-Managing Operations</div>
+            </div>
+        </div>
+        <ul class="nav-list">
+            <li class="nav-item active" onclick="switchTab('dashboard')">
+                <i data-lucide="layout-dashboard"></i> Dashboard
+            </li>
+            <li class="nav-item" onclick="switchTab('preprocessing')">
+                <i data-lucide="sliders"></i> Preprocessing
+            </li>
+            <li class="nav-item" onclick="switchTab('training')">
+                <i data-lucide="cpu"></i> Model Training
+            </li>
+            <li class="nav-item" onclick="switchTab('experiments')">
+                <i data-lucide="flask-conical"></i> Experiments
+            </li>
+            <li class="nav-item" onclick="switchTab('visualizations')">
+                <i data-lucide="bar-chart-3"></i> Visualizations
+            </li>
+            <li class="nav-item" onclick="switchTab('prediction')">
+                <i data-lucide="target"></i> Prediction Panel
+            </li>
+            <li class="nav-item" onclick="switchTab('reports')">
+                <i data-lucide="file-text"></i> Reports & Export
+            </li>
+        </ul>
+    </aside>
+
+    <!-- Main Wrapper -->
+    <main class="main-wrapper">
+        <div class="header-banner">
+            <div>
+                <h1 class="page-title" id="tab-title">Software Defect Operations Platform</h1>
+                <p class="page-subtitle" id="tab-subtitle">Automated Machine Learning Pipeline & Defect Prediction Engine</p>
+            </div>
+            <div style="display: flex; gap: 12px;">
+                <button class="btn btn-secondary" onclick="loadDatasetInfo()">
+                    <i data-lucide="refresh-cw"></i> Refresh State
+                </button>
+                <a href="/api/models/download" class="btn btn-primary">
+                    <i data-lucide="download"></i> Download Best Model
+                </a>
+            </div>
+        </div>
+
+        <!-- Metric Stat Cards -->
+        <div class="metrics-grid">
+            <div class="glass-card stat-card">
+                <span class="stat-label">Total Rows</span>
+                <span class="stat-value" id="stat-rows">60,002</span>
+                <span class="stat-sub">Dataset loaded</span>
+            </div>
+            <div class="glass-card stat-card">
+                <span class="stat-label">Features</span>
+                <span class="stat-value" id="stat-cols">23</span>
+                <span class="stat-sub" id="stat-target">Target: defect</span>
+            </div>
+            <div class="glass-card stat-card">
+                <span class="stat-label">Best Model</span>
+                <span class="stat-value" id="stat-best-model" style="font-size: 24px;">Random Forest</span>
+                <span class="stat-sub" id="stat-best-score">Accuracy: --</span>
+            </div>
+            <div class="glass-card stat-card">
+                <span class="stat-label">Train / Test Split</span>
+                <span class="stat-value" style="font-size: 24px;">80% / 20%</span>
+                <span class="stat-sub" id="stat-samples">48,001 Train | 12,001 Test</span>
+            </div>
+        </div>
+
+        <!-- Training Progress Bar & Live Logs -->
+        <div class="glass-card" style="margin-bottom: 32px;">
+            <div style="display: flex; justify-content: space-between; align-items: center;">
+                <h3 style="font-size: 16px; font-weight: 600;">System Operations Log Console</h3>
+                <span style="font-size: 12px; color: var(--accent-emerald);">● Real-Time Active</span>
+            </div>
+            <div class="progress-bar-container">
+                <div class="progress-bar-fill" id="progress-bar"></div>
+            </div>
+            <div class="log-console" id="log-console">
+                <div class="log-line">[SYSTEM] Platform initialized. Ready for operations.</div>
+            </div>
+        </div>
+
+        <!-- Tab 1: Dashboard -->
+        <div class="tab-panel active" id="panel-dashboard">
+            <div class="glass-card" style="margin-bottom: 24px;">
+                <h3 style="font-size: 18px; margin-bottom: 16px;">Model Comparison Matrix</h3>
+                <table class="custom-table" id="table-models">
+                    <thead>
+                        <tr>
+                            <th>Model</th>
+                            <th>Accuracy</th>
+                            <th>Precision</th>
+                            <th>Recall</th>
+                            <th>F1 Score</th>
+                            <th>ROC-AUC</th>
+                            <th>Status</th>
+                        </tr>
+                    </thead>
+                    <tbody id="tbody-models">
+                        <tr>
+                            <td colspan="7" style="text-align: center; color: var(--text-muted);">Click 'Train Models' to evaluate Random Forest, XGBoost, and SVM.</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+
+        <!-- Tab 2: Preprocessing -->
+        <div class="tab-panel" id="panel-preprocessing">
+            <div class="glass-card">
+                <h3 style="font-size: 18px; margin-bottom: 16px;">Automated Data Preprocessing Engine</h3>
+                <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 16px; margin-bottom: 24px;">
+                    <div>
+                        <label style="font-size: 12px; color: var(--text-muted);">Scaling Method</label>
+                        <select id="select-scaling" style="width: 100%; padding: 10px; border-radius: 8px; background: #0f172a; color: #fff; border: 1px solid var(--border-color); margin-top: 6px;">
+                            <option value="standard">StandardScaler</option>
+                            <option value="minmax">MinMaxScaler</option>
+                        </select>
+                    </div>
+                    <div>
+                        <label style="font-size: 12px; color: var(--text-muted);">Outlier Detection</label>
+                        <select id="select-outliers" style="width: 100%; padding: 10px; border-radius: 8px; background: #0f172a; color: #fff; border: 1px solid var(--border-color); margin-top: 6px;">
+                            <option value="iqr">IQR Method</option>
+                            <option value="zscore">Z-Score Method</option>
+                        </select>
+                    </div>
+                    <div>
+                        <label style="font-size: 12px; color: var(--text-muted);">Feature Selection (SelectKBest)</label>
+                        <input type="number" id="input-kfeatures" placeholder="Auto" style="width: 100%; padding: 10px; border-radius: 8px; background: #0f172a; color: #fff; border: 1px solid var(--border-color); margin-top: 6px;">
+                    </div>
+                </div>
+                <button class="btn btn-primary" onclick="runPreprocessing()">Run Preprocessing Pipeline</button>
+
+                <div style="margin-top: 24px;" id="div-prep-summary">
+                    <!-- Preprocessing summary table will be injected here -->
+                </div>
+            </div>
+        </div>
+
+        <!-- Tab 3: Model Training -->
+        <div class="tab-panel" id="panel-training">
+            <div class="glass-card" style="margin-bottom: 24px;">
+                <h3 style="font-size: 18px; margin-bottom: 12px;">Train Machine Learning Classifiers</h3>
+                <p style="font-size: 14px; color: var(--text-muted); margin-bottom: 20px;">
+                    Trains Random Forest, XGBoost, and SVM on 80% Training Data & evaluates on 20% Test Data.
+                </p>
+                <div style="display: flex; gap: 16px;">
+                    <button class="btn btn-primary" onclick="runModelTraining()">Train All Models</button>
+                    <button class="btn btn-secondary" onclick="runHyperparameterTuning()">Perform Hyperparameter Tuning</button>
+                </div>
+            </div>
+            <div class="glass-card" id="div-tuning-output" style="display: none;">
+                <h3 style="font-size: 18px; margin-bottom: 12px; color: var(--accent-emerald);">GridSearchCV Tuning Results</h3>
+                <pre id="pre-tuning-json" style="background: #020617; padding: 16px; border-radius: 8px; color: #38bdf8; overflow-x: auto;"></pre>
+            </div>
+        </div>
+
+        <!-- Tab 4: Experiments -->
+        <div class="tab-panel" id="panel-experiments">
+            <div class="glass-card">
+                <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 20px;">
+                    <h3 style="font-size: 18px;">5-Stage Automated Experiment Tracking</h3>
+                    <button class="btn btn-primary" onclick="runExperiments()">Execute All 5 Experiments</button>
+                </div>
+                <table class="custom-table">
+                    <thead>
+                        <tr>
+                            <th>Exp ID</th>
+                            <th>Experiment Name</th>
+                            <th>Best Model</th>
+                            <th>Pipeline Details</th>
+                        </tr>
+                    </thead>
+                    <tbody id="tbody-experiments">
+                        <tr>
+                            <td colspan="4" style="text-align: center; color: var(--text-muted);">Click 'Execute All 5 Experiments' to compare Raw, Preprocessed, Scaled, Feature Selected, and Tuned stages.</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+
+        <!-- Tab 5: Visualizations -->
+        <div class="tab-panel" id="panel-visualizations">
+            <div class="charts-grid" id="charts-container">
+                <!-- Visualizations dynamically loaded -->
+            </div>
+        </div>
+
+        <!-- Tab 6: Prediction Panel -->
+        <div class="tab-panel" id="panel-prediction">
+            <div class="glass-card">
+                <h3 style="font-size: 18px; margin-bottom: 16px;">Real-Time Software Defect Prediction Engine</h3>
+                <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 16px;" id="div-prediction-inputs">
+                    <!-- Dynamic inputs based on feature names -->
+                </div>
+                <div style="margin-top: 24px; display: flex; gap: 16px;">
+                    <button class="btn btn-primary" onclick="runSinglePrediction()">Predict Defect Status</button>
+                    <a href="/api/predict/download" id="btn-download-preds" class="btn btn-secondary" style="display: none;">
+                        <i data-lucide="download"></i> Export Predictions CSV
+                    </a>
+                </div>
+
+                <div id="div-prediction-result" style="margin-top: 24px; display: none;" class="glass-card">
+                    <h4 style="font-size: 16px; margin-bottom: 8px;">Prediction Outcome</h4>
+                    <div style="font-size: 24px; font-weight: 700;" id="txt-pred-outcome">--</div>
+                    <div style="font-size: 14px; color: var(--text-muted); margin-top: 4px;" id="txt-pred-confidence">--</div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Tab 7: Reports -->
+        <div class="tab-panel" id="panel-reports">
+            <div class="glass-card">
+                <h3 style="font-size: 18px; margin-bottom: 16px;">Automated Executive Reports & Exports</h3>
+                <div style="display: flex; gap: 20px; flex-wrap: wrap;">
+                    <a href="/api/reports/download/pdf" class="btn btn-primary">
+                        <i data-lucide="file-text"></i> Download Full PDF Report
+                    </a>
+                    <a href="/api/reports/download/csv" class="btn btn-secondary">
+                        <i data-lucide="file-spreadsheet"></i> Download Experiment CSV Summary
+                    </a>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <script src="/js/app.js"></script>
+</body>
+</html>

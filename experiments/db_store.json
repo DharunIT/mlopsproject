@@ -1,0 +1,1391 @@
+{
+  "experiments": [
+    {
+      "experiment_id": "Exp-1",
+      "name": "Raw Dataset",
+      "description": "Baseline model trained on uncleaned, unscaled dataset",
+      "metrics": [
+        {
+          "model": "Random Forest",
+          "accuracy": 100.0,
+          "precision": 100.0,
+          "recall": 100.0,
+          "f1_score": 100.0,
+          "roc_auc": 1.0,
+          "confusion_matrix": [
+            [
+              355,
+              0
+            ],
+            [
+              0,
+              11645
+            ]
+          ]
+        },
+        {
+          "model": "XGBoost (GradientBoosting)",
+          "accuracy": 100.0,
+          "precision": 100.0,
+          "recall": 100.0,
+          "f1_score": 100.0,
+          "roc_auc": 1.0,
+          "confusion_matrix": [
+            [
+              355,
+              0
+            ],
+            [
+              0,
+              11645
+            ]
+          ]
+        },
+        {
+          "model": "SVM",
+          "accuracy": 97.04,
+          "precision": 97.04,
+          "recall": 100.0,
+          "f1_score": 98.5,
+          "roc_auc": 0.9289,
+          "confusion_matrix": [
+            [
+              0,
+              355
+            ],
+            [
+              0,
+              11645
+            ]
+          ]
+        }
+      ],
+      "best_model": "Random Forest"
+    },
+    {
+      "experiment_id": "Exp-1",
+      "name": "Raw Dataset",
+      "description": "Baseline model trained on uncleaned, unscaled dataset",
+      "metrics": [
+        {
+          "model": "Random Forest",
+          "accuracy": 100.0,
+          "precision": 100.0,
+          "recall": 100.0,
+          "f1_score": 100.0,
+          "roc_auc": 1.0,
+          "confusion_matrix": [
+            [
+              355,
+              0
+            ],
+            [
+              0,
+              11645
+            ]
+          ]
+        },
+        {
+          "model": "XGBoost (GradientBoosting)",
+          "accuracy": 100.0,
+          "precision": 100.0,
+          "recall": 100.0,
+          "f1_score": 100.0,
+          "roc_auc": 1.0,
+          "confusion_matrix": [
+            [
+              355,
+              0
+            ],
+            [
+              0,
+              11645
+            ]
+          ]
+        },
+        {
+          "model": "SVM",
+          "accuracy": 95.4,
+          "precision": 97.34,
+          "recall": 97.94,
+          "f1_score": 97.64,
+          "roc_auc": 0.8002,
+          "confusion_matrix": [
+            [
+              43,
+              312
+            ],
+            [
+              240,
+              11405
+            ]
+          ]
+        }
+      ],
+      "best_model": "Random Forest"
+    },
+    {
+      "experiment_id": "Exp-2",
+      "name": "Preprocessed Dataset",
+      "description": "Duplicates removed, missing values imputed, outliers filtered",
+      "metrics": [
+        {
+          "model": "Random Forest",
+          "accuracy": 100.0,
+          "precision": 100.0,
+          "recall": 100.0,
+          "f1_score": 100.0,
+          "roc_auc": 1.0,
+          "confusion_matrix": [
+            [
+              355,
+              0
+            ],
+            [
+              0,
+              11645
+            ]
+          ]
+        },
+        {
+          "model": "XGBoost (GradientBoosting)",
+          "accuracy": 100.0,
+          "precision": 100.0,
+          "recall": 100.0,
+          "f1_score": 100.0,
+          "roc_auc": 1.0,
+          "confusion_matrix": [
+            [
+              355,
+              0
+            ],
+            [
+              0,
+              11645
+            ]
+          ]
+        },
+        {
+          "model": "SVM",
+          "accuracy": 98.42,
+          "precision": 98.85,
+          "recall": 99.54,
+          "f1_score": 99.19,
+          "roc_auc": 0.9927,
+          "confusion_matrix": [
+            [
+              220,
+              135
+            ],
+            [
+              54,
+              11591
+            ]
+          ]
+        }
+      ],
+      "best_model": "Random Forest"
+    },
+    {
+      "experiment_id": "Exp-3",
+      "name": "Scaled Dataset",
+      "description": "Feature values scaled using StandardScaler",
+      "metrics": [
+        {
+          "model": "Random Forest",
+          "accuracy": 100.0,
+          "precision": 100.0,
+          "recall": 100.0,
+          "f1_score": 100.0,
+          "roc_auc": 1.0,
+          "confusion_matrix": [
+            [
+              355,
+              0
+            ],
+            [
+              0,
+              11645
+            ]
+          ]
+        },
+        {
+          "model": "XGBoost (GradientBoosting)",
+          "accuracy": 100.0,
+          "precision": 100.0,
+          "recall": 100.0,
+          "f1_score": 100.0,
+          "roc_auc": 1.0,
+          "confusion_matrix": [
+            [
+              355,
+              0
+            ],
+            [
+              0,
+              11645
+            ]
+          ]
+        },
+        {
+          "model": "SVM",
+          "accuracy": 98.42,
+          "precision": 98.85,
+          "recall": 99.54,
+          "f1_score": 99.19,
+          "roc_auc": 0.9927,
+          "confusion_matrix": [
+            [
+              220,
+              135
+            ],
+            [
+              54,
+              11591
+            ]
+          ]
+        }
+      ],
+      "best_model": "Random Forest"
+    },
+    {
+      "experiment_id": "Exp-1",
+      "name": "Raw Dataset",
+      "description": "Baseline model trained on uncleaned, unscaled dataset",
+      "metrics": [
+        {
+          "model": "Random Forest",
+          "accuracy": 99.9,
+          "precision": 99.9,
+          "recall": 100.0,
+          "f1_score": 99.95,
+          "roc_auc": 1.0,
+          "confusion_matrix": [
+            [
+              55,
+              2
+            ],
+            [
+              0,
+              1943
+            ]
+          ]
+        },
+        {
+          "model": "XGBoost (GradientBoosting)",
+          "accuracy": 100.0,
+          "precision": 100.0,
+          "recall": 100.0,
+          "f1_score": 100.0,
+          "roc_auc": 1.0,
+          "confusion_matrix": [
+            [
+              57,
+              0
+            ],
+            [
+              0,
+              1943
+            ]
+          ]
+        },
+        {
+          "model": "SVM",
+          "accuracy": 97.15,
+          "precision": 97.15,
+          "recall": 100.0,
+          "f1_score": 98.55,
+          "roc_auc": 0.8011,
+          "confusion_matrix": [
+            [
+              0,
+              57
+            ],
+            [
+              0,
+              1943
+            ]
+          ]
+        }
+      ],
+      "best_model": "XGBoost (GradientBoosting)"
+    },
+    {
+      "experiment_id": "Exp-2",
+      "name": "Preprocessed Dataset",
+      "description": "Duplicates removed, missing values imputed, outliers filtered",
+      "metrics": [
+        {
+          "model": "Random Forest",
+          "accuracy": 100.0,
+          "precision": 100.0,
+          "recall": 100.0,
+          "f1_score": 100.0,
+          "roc_auc": 1.0,
+          "confusion_matrix": [
+            [
+              355,
+              0
+            ],
+            [
+              0,
+              11645
+            ]
+          ]
+        },
+        {
+          "model": "XGBoost (GradientBoosting)",
+          "accuracy": 100.0,
+          "precision": 100.0,
+          "recall": 100.0,
+          "f1_score": 100.0,
+          "roc_auc": 1.0,
+          "confusion_matrix": [
+            [
+              355,
+              0
+            ],
+            [
+              0,
+              11645
+            ]
+          ]
+        },
+        {
+          "model": "SVM",
+          "accuracy": 98.43,
+          "precision": 98.75,
+          "recall": 99.65,
+          "f1_score": 99.2,
+          "roc_auc": 0.9936,
+          "confusion_matrix": [
+            [
+              208,
+              147
+            ],
+            [
+              41,
+              11604
+            ]
+          ]
+        }
+      ],
+      "best_model": "Random Forest"
+    },
+    {
+      "experiment_id": "Exp-2",
+      "name": "Preprocessed Dataset",
+      "description": "Duplicates removed, missing values imputed, outliers filtered",
+      "metrics": [
+        {
+          "model": "Random Forest",
+          "accuracy": 99.9,
+          "precision": 99.9,
+          "recall": 100.0,
+          "f1_score": 99.95,
+          "roc_auc": 1.0,
+          "confusion_matrix": [
+            [
+              55,
+              2
+            ],
+            [
+              0,
+              1943
+            ]
+          ]
+        },
+        {
+          "model": "XGBoost (GradientBoosting)",
+          "accuracy": 100.0,
+          "precision": 100.0,
+          "recall": 100.0,
+          "f1_score": 100.0,
+          "roc_auc": 1.0,
+          "confusion_matrix": [
+            [
+              57,
+              0
+            ],
+            [
+              0,
+              1943
+            ]
+          ]
+        },
+        {
+          "model": "SVM",
+          "accuracy": 97.6,
+          "precision": 97.59,
+          "recall": 100.0,
+          "f1_score": 98.78,
+          "roc_auc": 0.986,
+          "confusion_matrix": [
+            [
+              9,
+              48
+            ],
+            [
+              0,
+              1943
+            ]
+          ]
+        }
+      ],
+      "best_model": "XGBoost (GradientBoosting)"
+    },
+    {
+      "experiment_id": "Exp-3",
+      "name": "Scaled Dataset",
+      "description": "Feature values scaled using StandardScaler",
+      "metrics": [
+        {
+          "model": "Random Forest",
+          "accuracy": 99.9,
+          "precision": 99.9,
+          "recall": 100.0,
+          "f1_score": 99.95,
+          "roc_auc": 1.0,
+          "confusion_matrix": [
+            [
+              55,
+              2
+            ],
+            [
+              0,
+              1943
+            ]
+          ]
+        },
+        {
+          "model": "XGBoost (GradientBoosting)",
+          "accuracy": 100.0,
+          "precision": 100.0,
+          "recall": 100.0,
+          "f1_score": 100.0,
+          "roc_auc": 1.0,
+          "confusion_matrix": [
+            [
+              57,
+              0
+            ],
+            [
+              0,
+              1943
+            ]
+          ]
+        },
+        {
+          "model": "SVM",
+          "accuracy": 97.6,
+          "precision": 97.59,
+          "recall": 100.0,
+          "f1_score": 98.78,
+          "roc_auc": 0.986,
+          "confusion_matrix": [
+            [
+              9,
+              48
+            ],
+            [
+              0,
+              1943
+            ]
+          ]
+        }
+      ],
+      "best_model": "XGBoost (GradientBoosting)"
+    },
+    {
+      "experiment_id": "Exp-4",
+      "name": "Feature Selected Dataset",
+      "description": "Top 13 features selected via SelectKBest correlation score",
+      "metrics": [
+        {
+          "model": "Random Forest",
+          "accuracy": 99.9,
+          "precision": 99.9,
+          "recall": 100.0,
+          "f1_score": 99.95,
+          "roc_auc": 1.0,
+          "confusion_matrix": [
+            [
+              55,
+              2
+            ],
+            [
+              0,
+              1943
+            ]
+          ]
+        },
+        {
+          "model": "XGBoost (GradientBoosting)",
+          "accuracy": 100.0,
+          "precision": 100.0,
+          "recall": 100.0,
+          "f1_score": 100.0,
+          "roc_auc": 1.0,
+          "confusion_matrix": [
+            [
+              57,
+              0
+            ],
+            [
+              0,
+              1943
+            ]
+          ]
+        },
+        {
+          "model": "SVM",
+          "accuracy": 98.4,
+          "precision": 98.58,
+          "recall": 99.79,
+          "f1_score": 99.18,
+          "roc_auc": 0.9915,
+          "confusion_matrix": [
+            [
+              29,
+              28
+            ],
+            [
+              4,
+              1939
+            ]
+          ]
+        }
+      ],
+      "best_model": "XGBoost (GradientBoosting)"
+    },
+    {
+      "experiment_id": "Exp-4",
+      "name": "Feature Selected Dataset",
+      "description": "Top 13 features selected via SelectKBest correlation score",
+      "metrics": [
+        {
+          "model": "Random Forest",
+          "accuracy": 100.0,
+          "precision": 100.0,
+          "recall": 100.0,
+          "f1_score": 100.0,
+          "roc_auc": 1.0,
+          "confusion_matrix": [
+            [
+              355,
+              0
+            ],
+            [
+              0,
+              11645
+            ]
+          ]
+        },
+        {
+          "model": "XGBoost (GradientBoosting)",
+          "accuracy": 100.0,
+          "precision": 100.0,
+          "recall": 100.0,
+          "f1_score": 100.0,
+          "roc_auc": 1.0,
+          "confusion_matrix": [
+            [
+              355,
+              0
+            ],
+            [
+              0,
+              11645
+            ]
+          ]
+        },
+        {
+          "model": "SVM",
+          "accuracy": 98.77,
+          "precision": 98.94,
+          "recall": 99.8,
+          "f1_score": 99.37,
+          "roc_auc": 0.9964,
+          "confusion_matrix": [
+            [
+              230,
+              125
+            ],
+            [
+              23,
+              11622
+            ]
+          ]
+        }
+      ],
+      "best_model": "Random Forest"
+    },
+    {
+      "experiment_id": "Exp-5",
+      "name": "Hyperparameter Tuned Model",
+      "description": "GridSearchCV hyperparameter tuning on top model (XGBoost (GradientBoosting))",
+      "metrics": [
+        {
+          "model": "XGBoost (GradientBoosting) (Tuned)",
+          "accuracy": 100.0,
+          "precision": 100.0,
+          "recall": 100.0,
+          "f1_score": 100.0,
+          "r2_score": 100.0,
+          "improvement": 0.0
+        }
+      ],
+      "best_model": "XGBoost (GradientBoosting) (Tuned)",
+      "tuning_details": {
+        "model_name": "XGBoost (GradientBoosting)",
+        "best_params": {
+          "learning_rate": 0.05,
+          "max_depth": 3,
+          "n_estimators": 100
+        },
+        "best_cv_score": 0.9997,
+        "baseline_test_score": 100.0,
+        "tuned_test_score": 100.0,
+        "accuracy_improvement_pct": 0.0
+      }
+    },
+    {
+      "experiment_id": "Exp-5",
+      "name": "Hyperparameter Tuned Model",
+      "description": "GridSearchCV hyperparameter tuning on top model (Random Forest)",
+      "metrics": [
+        {
+          "model": "Random Forest (Tuned)",
+          "accuracy": 100.0,
+          "precision": 100.0,
+          "recall": 100.0,
+          "f1_score": 100.0,
+          "r2_score": 100.0,
+          "improvement": 0.0
+        }
+      ],
+      "best_model": "Random Forest (Tuned)",
+      "tuning_details": {
+        "model_name": "Random Forest",
+        "best_params": {
+          "max_depth": null,
+          "min_samples_split": 2,
+          "n_estimators": 50
+        },
+        "best_cv_score": 1.0,
+        "baseline_test_score": 100.0,
+        "tuned_test_score": 100.0,
+        "accuracy_improvement_pct": 0.0
+      }
+    },
+    {
+      "experiment_id": "Exp-1",
+      "name": "Raw Dataset",
+      "description": "Baseline model trained on uncleaned, unscaled dataset",
+      "metrics": [
+        {
+          "model": "Random Forest",
+          "accuracy": 99.9,
+          "precision": 99.9,
+          "recall": 100.0,
+          "f1_score": 99.95,
+          "roc_auc": 1.0,
+          "confusion_matrix": [
+            [
+              55,
+              2
+            ],
+            [
+              0,
+              1943
+            ]
+          ]
+        },
+        {
+          "model": "XGBoost (GradientBoosting)",
+          "accuracy": 100.0,
+          "precision": 100.0,
+          "recall": 100.0,
+          "f1_score": 100.0,
+          "roc_auc": 1.0,
+          "confusion_matrix": [
+            [
+              57,
+              0
+            ],
+            [
+              0,
+              1943
+            ]
+          ]
+        },
+        {
+          "model": "SVM",
+          "accuracy": 97.15,
+          "precision": 97.15,
+          "recall": 100.0,
+          "f1_score": 98.55,
+          "roc_auc": 0.8011,
+          "confusion_matrix": [
+            [
+              0,
+              57
+            ],
+            [
+              0,
+              1943
+            ]
+          ]
+        }
+      ],
+      "best_model": "XGBoost (GradientBoosting)"
+    },
+    {
+      "experiment_id": "Exp-3",
+      "name": "Scaled Dataset",
+      "description": "Feature values scaled using StandardScaler",
+      "metrics": [
+        {
+          "model": "Random Forest",
+          "accuracy": 100.0,
+          "precision": 100.0,
+          "recall": 100.0,
+          "f1_score": 100.0,
+          "roc_auc": 1.0,
+          "confusion_matrix": [
+            [
+              355,
+              0
+            ],
+            [
+              0,
+              11645
+            ]
+          ]
+        },
+        {
+          "model": "XGBoost (GradientBoosting)",
+          "accuracy": 100.0,
+          "precision": 100.0,
+          "recall": 100.0,
+          "f1_score": 100.0,
+          "roc_auc": 1.0,
+          "confusion_matrix": [
+            [
+              355,
+              0
+            ],
+            [
+              0,
+              11645
+            ]
+          ]
+        },
+        {
+          "model": "SVM",
+          "accuracy": 98.43,
+          "precision": 98.75,
+          "recall": 99.65,
+          "f1_score": 99.2,
+          "roc_auc": 0.9936,
+          "confusion_matrix": [
+            [
+              208,
+              147
+            ],
+            [
+              41,
+              11604
+            ]
+          ]
+        }
+      ],
+      "best_model": "Random Forest"
+    },
+    {
+      "experiment_id": "Exp-2",
+      "name": "Preprocessed Dataset",
+      "description": "Duplicates removed, missing values imputed, outliers filtered",
+      "metrics": [
+        {
+          "model": "Random Forest",
+          "accuracy": 99.9,
+          "precision": 99.9,
+          "recall": 100.0,
+          "f1_score": 99.95,
+          "roc_auc": 1.0,
+          "confusion_matrix": [
+            [
+              55,
+              2
+            ],
+            [
+              0,
+              1943
+            ]
+          ]
+        },
+        {
+          "model": "XGBoost (GradientBoosting)",
+          "accuracy": 100.0,
+          "precision": 100.0,
+          "recall": 100.0,
+          "f1_score": 100.0,
+          "roc_auc": 1.0,
+          "confusion_matrix": [
+            [
+              57,
+              0
+            ],
+            [
+              0,
+              1943
+            ]
+          ]
+        },
+        {
+          "model": "SVM",
+          "accuracy": 97.6,
+          "precision": 97.59,
+          "recall": 100.0,
+          "f1_score": 98.78,
+          "roc_auc": 0.986,
+          "confusion_matrix": [
+            [
+              9,
+              48
+            ],
+            [
+              0,
+              1943
+            ]
+          ]
+        }
+      ],
+      "best_model": "XGBoost (GradientBoosting)"
+    },
+    {
+      "experiment_id": "Exp-3",
+      "name": "Scaled Dataset",
+      "description": "Feature values scaled using StandardScaler",
+      "metrics": [
+        {
+          "model": "Random Forest",
+          "accuracy": 99.9,
+          "precision": 99.9,
+          "recall": 100.0,
+          "f1_score": 99.95,
+          "roc_auc": 1.0,
+          "confusion_matrix": [
+            [
+              55,
+              2
+            ],
+            [
+              0,
+              1943
+            ]
+          ]
+        },
+        {
+          "model": "XGBoost (GradientBoosting)",
+          "accuracy": 100.0,
+          "precision": 100.0,
+          "recall": 100.0,
+          "f1_score": 100.0,
+          "roc_auc": 1.0,
+          "confusion_matrix": [
+            [
+              57,
+              0
+            ],
+            [
+              0,
+              1943
+            ]
+          ]
+        },
+        {
+          "model": "SVM",
+          "accuracy": 97.6,
+          "precision": 97.59,
+          "recall": 100.0,
+          "f1_score": 98.78,
+          "roc_auc": 0.986,
+          "confusion_matrix": [
+            [
+              9,
+              48
+            ],
+            [
+              0,
+              1943
+            ]
+          ]
+        }
+      ],
+      "best_model": "XGBoost (GradientBoosting)"
+    },
+    {
+      "experiment_id": "Exp-4",
+      "name": "Feature Selected Dataset",
+      "description": "Top 13 features selected via SelectKBest correlation score",
+      "metrics": [
+        {
+          "model": "Random Forest",
+          "accuracy": 99.9,
+          "precision": 99.9,
+          "recall": 100.0,
+          "f1_score": 99.95,
+          "roc_auc": 1.0,
+          "confusion_matrix": [
+            [
+              55,
+              2
+            ],
+            [
+              0,
+              1943
+            ]
+          ]
+        },
+        {
+          "model": "XGBoost (GradientBoosting)",
+          "accuracy": 100.0,
+          "precision": 100.0,
+          "recall": 100.0,
+          "f1_score": 100.0,
+          "roc_auc": 1.0,
+          "confusion_matrix": [
+            [
+              57,
+              0
+            ],
+            [
+              0,
+              1943
+            ]
+          ]
+        },
+        {
+          "model": "SVM",
+          "accuracy": 98.4,
+          "precision": 98.58,
+          "recall": 99.79,
+          "f1_score": 99.18,
+          "roc_auc": 0.9915,
+          "confusion_matrix": [
+            [
+              29,
+              28
+            ],
+            [
+              4,
+              1939
+            ]
+          ]
+        }
+      ],
+      "best_model": "XGBoost (GradientBoosting)"
+    },
+    {
+      "experiment_id": "Exp-5",
+      "name": "Hyperparameter Tuned Model",
+      "description": "GridSearchCV hyperparameter tuning on top model (XGBoost (GradientBoosting))",
+      "metrics": [
+        {
+          "model": "XGBoost (GradientBoosting) (Tuned)",
+          "accuracy": 100.0,
+          "precision": 100.0,
+          "recall": 100.0,
+          "f1_score": 100.0,
+          "r2_score": 100.0,
+          "improvement": 0.0
+        }
+      ],
+      "best_model": "XGBoost (GradientBoosting) (Tuned)",
+      "tuning_details": {
+        "model_name": "XGBoost (GradientBoosting)",
+        "best_params": {
+          "learning_rate": 0.1,
+          "max_depth": 3,
+          "n_estimators": 100
+        },
+        "best_cv_score": 1.0,
+        "baseline_test_score": 100.0,
+        "tuned_test_score": 100.0,
+        "accuracy_improvement_pct": 0.0
+      }
+    },
+    {
+      "experiment_id": "Exp-4",
+      "name": "Feature Selected Dataset",
+      "description": "Top 13 features selected via SelectKBest correlation score",
+      "metrics": [
+        {
+          "model": "Random Forest",
+          "accuracy": 100.0,
+          "precision": 100.0,
+          "recall": 100.0,
+          "f1_score": 100.0,
+          "roc_auc": 1.0,
+          "confusion_matrix": [
+            [
+              355,
+              0
+            ],
+            [
+              0,
+              11645
+            ]
+          ]
+        },
+        {
+          "model": "XGBoost (GradientBoosting)",
+          "accuracy": 100.0,
+          "precision": 100.0,
+          "recall": 100.0,
+          "f1_score": 100.0,
+          "roc_auc": 1.0,
+          "confusion_matrix": [
+            [
+              355,
+              0
+            ],
+            [
+              0,
+              11645
+            ]
+          ]
+        },
+        {
+          "model": "SVM",
+          "accuracy": 98.92,
+          "precision": 99.16,
+          "recall": 99.73,
+          "f1_score": 99.44,
+          "roc_auc": 0.9967,
+          "confusion_matrix": [
+            [
+              257,
+              98
+            ],
+            [
+              32,
+              11613
+            ]
+          ]
+        }
+      ],
+      "best_model": "Random Forest"
+    },
+    {
+      "experiment_id": "Exp-5",
+      "name": "Hyperparameter Tuned Model",
+      "description": "GridSearchCV hyperparameter tuning on top model (Random Forest)",
+      "metrics": [
+        {
+          "model": "Random Forest (Tuned)",
+          "accuracy": 100.0,
+          "precision": 100.0,
+          "recall": 100.0,
+          "f1_score": 100.0,
+          "r2_score": 100.0,
+          "improvement": 0.0
+        }
+      ],
+      "best_model": "Random Forest (Tuned)",
+      "tuning_details": {
+        "model_name": "Random Forest",
+        "best_params": {
+          "max_depth": null,
+          "min_samples_split": 2,
+          "n_estimators": 50
+        },
+        "best_cv_score": 1.0,
+        "baseline_test_score": 100.0,
+        "tuned_test_score": 100.0,
+        "accuracy_improvement_pct": 0.0
+      }
+    },
+    {
+      "experiment_id": "Exp-1",
+      "name": "Raw Dataset",
+      "description": "Baseline model trained on uncleaned, unscaled dataset",
+      "metrics": [
+        {
+          "model": "Random Forest",
+          "accuracy": 100.0,
+          "precision": 100.0,
+          "recall": 100.0,
+          "f1_score": 100.0,
+          "roc_auc": 1.0,
+          "confusion_matrix": [
+            [
+              355,
+              0
+            ],
+            [
+              0,
+              11645
+            ]
+          ]
+        },
+        {
+          "model": "XGBoost (GradientBoosting)",
+          "accuracy": 100.0,
+          "precision": 100.0,
+          "recall": 100.0,
+          "f1_score": 100.0,
+          "roc_auc": 1.0,
+          "confusion_matrix": [
+            [
+              355,
+              0
+            ],
+            [
+              0,
+              11645
+            ]
+          ]
+        },
+        {
+          "model": "SVM",
+          "accuracy": 97.04,
+          "precision": 97.04,
+          "recall": 100.0,
+          "f1_score": 98.5,
+          "roc_auc": 0.9848,
+          "confusion_matrix": [
+            [
+              0,
+              355
+            ],
+            [
+              0,
+              11645
+            ]
+          ]
+        }
+      ],
+      "best_model": "Random Forest"
+    },
+    {
+      "experiment_id": "Exp-2",
+      "name": "Preprocessed Dataset",
+      "description": "Duplicates removed, missing values imputed, outliers filtered",
+      "metrics": [
+        {
+          "model": "Random Forest",
+          "accuracy": 100.0,
+          "precision": 100.0,
+          "recall": 100.0,
+          "f1_score": 100.0,
+          "roc_auc": 1.0,
+          "confusion_matrix": [
+            [
+              355,
+              0
+            ],
+            [
+              0,
+              11645
+            ]
+          ]
+        },
+        {
+          "model": "XGBoost (GradientBoosting)",
+          "accuracy": 100.0,
+          "precision": 100.0,
+          "recall": 100.0,
+          "f1_score": 100.0,
+          "roc_auc": 1.0,
+          "confusion_matrix": [
+            [
+              355,
+              0
+            ],
+            [
+              0,
+              11645
+            ]
+          ]
+        },
+        {
+          "model": "SVM",
+          "accuracy": 98.43,
+          "precision": 98.75,
+          "recall": 99.65,
+          "f1_score": 99.2,
+          "roc_auc": 0.9936,
+          "confusion_matrix": [
+            [
+              208,
+              147
+            ],
+            [
+              41,
+              11604
+            ]
+          ]
+        }
+      ],
+      "best_model": "Random Forest"
+    },
+    {
+      "experiment_id": "Exp-3",
+      "name": "Scaled Dataset",
+      "description": "Feature values scaled using StandardScaler",
+      "metrics": [
+        {
+          "model": "Random Forest",
+          "accuracy": 100.0,
+          "precision": 100.0,
+          "recall": 100.0,
+          "f1_score": 100.0,
+          "roc_auc": 1.0,
+          "confusion_matrix": [
+            [
+              355,
+              0
+            ],
+            [
+              0,
+              11645
+            ]
+          ]
+        },
+        {
+          "model": "XGBoost (GradientBoosting)",
+          "accuracy": 100.0,
+          "precision": 100.0,
+          "recall": 100.0,
+          "f1_score": 100.0,
+          "roc_auc": 1.0,
+          "confusion_matrix": [
+            [
+              355,
+              0
+            ],
+            [
+              0,
+              11645
+            ]
+          ]
+        },
+        {
+          "model": "SVM",
+          "accuracy": 98.43,
+          "precision": 98.75,
+          "recall": 99.65,
+          "f1_score": 99.2,
+          "roc_auc": 0.9936,
+          "confusion_matrix": [
+            [
+              208,
+              147
+            ],
+            [
+              41,
+              11604
+            ]
+          ]
+        }
+      ],
+      "best_model": "Random Forest"
+    },
+    {
+      "experiment_id": "Exp-4",
+      "name": "Feature Selected Dataset",
+      "description": "Top 13 features selected via SelectKBest correlation score",
+      "metrics": [
+        {
+          "model": "Random Forest",
+          "accuracy": 100.0,
+          "precision": 100.0,
+          "recall": 100.0,
+          "f1_score": 100.0,
+          "roc_auc": 1.0,
+          "confusion_matrix": [
+            [
+              355,
+              0
+            ],
+            [
+              0,
+              11645
+            ]
+          ]
+        },
+        {
+          "model": "XGBoost (GradientBoosting)",
+          "accuracy": 100.0,
+          "precision": 100.0,
+          "recall": 100.0,
+          "f1_score": 100.0,
+          "roc_auc": 1.0,
+          "confusion_matrix": [
+            [
+              355,
+              0
+            ],
+            [
+              0,
+              11645
+            ]
+          ]
+        },
+        {
+          "model": "SVM",
+          "accuracy": 98.92,
+          "precision": 99.16,
+          "recall": 99.73,
+          "f1_score": 99.44,
+          "roc_auc": 0.9967,
+          "confusion_matrix": [
+            [
+              257,
+              98
+            ],
+            [
+              32,
+              11613
+            ]
+          ]
+        }
+      ],
+      "best_model": "Random Forest"
+    },
+    {
+      "experiment_id": "Exp-5",
+      "name": "Hyperparameter Tuned Model",
+      "description": "GridSearchCV hyperparameter tuning on top model (Random Forest)",
+      "metrics": [
+        {
+          "model": "Random Forest (Tuned)",
+          "accuracy": 100.0,
+          "precision": 100.0,
+          "recall": 100.0,
+          "f1_score": 100.0,
+          "r2_score": 100.0,
+          "improvement": 0.0
+        }
+      ],
+      "best_model": "Random Forest (Tuned)",
+      "tuning_details": {
+        "model_name": "Random Forest",
+        "best_params": {
+          "max_depth": null,
+          "min_samples_split": 2,
+          "n_estimators": 50
+        },
+        "best_cv_score": 1.0,
+        "baseline_test_score": 100.0,
+        "tuned_test_score": 100.0,
+        "accuracy_improvement_pct": 0.0
+      }
+    }
+  ],
+  "models": [],
+  "predictions": []
+}
